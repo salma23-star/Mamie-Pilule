@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mamie Pilule : le suivi des traitements, avec tendresse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17323a; --teal:#1f6f78; --mint:#e3f1ec; --sun:#f4c95d; --paper:#fbfdfb; --muted:#4d6a70;
+  --serif:"Fraunces",Georgia,serif; --sans:"Nunito","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e8f3f1; --teal:#7cc7cd; --mint:#1c3a40; --sun:#f4c95d; --paper:#10262b; --muted:#a9c3c6;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);font-size:1.15rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+header.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--mint)}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;padding-top:.6rem;padding-bottom:.6rem}
+header.top strong{font-family:var(--serif);font-size:1.3rem;margin-right:auto}
+header.top a{text-decoration:none;font-weight:700;font-size:1rem;padding:.2rem .1rem}
+header.top a:hover{text-decoration:underline}
+.hero{padding:4rem 0 3rem}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.05;margin:0 0 1rem;max-width:14ch}
+.hero p{max-width:34em;font-size:1.3rem;color:var(--muted);margin:0 0 1.5rem}
+.btn{display:inline-block;background:var(--sun);color:#17323a;font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px}
+.hero .bubble{margin-top:2.5rem;background:var(--mint);border-radius:1.5rem 1.5rem 1.5rem .3rem;padding:1.1rem 1.4rem;max-width:28em;font-weight:600}
+section{padding:3rem 0;border-top:2px solid var(--mint)}
+h2{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.4rem);margin:0 0 .5rem;line-height:1.15}
+.lead{color:var(--muted);margin:0 0 1.75rem;max-width:40em}
+.three{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.box{background:var(--mint);border-radius:1rem;padding:1.25rem 1.4rem}
+.box h3{font-family:var(--serif);margin:0 0 .4rem;font-size:1.3rem}
+.box p{margin:0}
+dl.feat{margin:0;display:grid;gap:1.1rem}
+dl.feat div{padding-left:1.1rem;border-left:5px solid var(--sun)}
+dl.feat dt{font-weight:700;font-size:1.2rem}
+dl.feat dd{margin:0;color:var(--muted)}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.flow li{background:var(--mint);border-radius:1rem;padding:1rem 1.3rem}
+.flow li::after{content:"↓";display:block;text-align:center;color:var(--teal);font-weight:700;margin-top:.5rem}
+.flow li:last-child::after{content:none}
+.flow li.end{background:var(--sun);color:#17323a}
+.cols{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cols h3{font-family:var(--serif);margin:0 0 .4rem}
+.cols ul{margin:0;padding-left:1.2rem}
+.cols li{margin-bottom:.3rem}
+.scale details{background:var(--mint);border-radius:1rem;margin-bottom:.7rem;padding:.9rem 1.3rem}
+.scale summary{cursor:pointer;font-weight:700;font-size:1.2rem}
+.scale p{margin:.6rem 0 0}
+.story{display:grid;gap:.9rem;counter-reset:s;list-style:none;margin:0;padding:0}
+.story li{counter-increment:s;position:relative;padding-left:3.2rem}
+.story li::before{content:counter(s);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--sun);color:#17323a;font-weight:700;display:grid;place-items:center}
+.result{margin-top:1.5rem;background:var(--mint);border-radius:1rem;padding:1.1rem 1.4rem;font-weight:600}
+footer{padding:2.5rem 0;text-align:center;color:var(--muted);font-size:1rem}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <strong>Mamie Pillule</strong>
+    <a href="#idee">L'idée</a>
+    <a href="#services">Services</a>
+    <a href="#ia">Intelligence artificielle</a>
+    <a href="#donnees">Données et outils</a>
+    <a href="#utilites">Utilités</a>
+    <a href="#scenario">Scénario</a>
+    <a href="#responsabilite">Responsabilité</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+<div class="hero">
+  <h1>Quelqu'un pense à votre traitement.</h1>
+  <p>Mamie Pilule rapproche les patients de leur médecin et aide les personnes âgées à ne plus oublier leurs médicaments ni leurs rendez-vous.</p>
+  <a class="btn" href="#scenario">Voir un exemple de journée</a>
+  <div class="bubble">« C'est l'heure de votre comprimé, Mamie. N'oubliez pas de le noter une fois pris. »</div>
+</div>
+
+<section id="idee">
+  <h2>L'idée en trois questions</h2>
+  <p class="lead">Une application web et mobile qui facilite la communication entre les médecins et leurs patients, tout en accompagnant les patients au quotidien.</p>
+  <div class="three">
+    <div class="box">
+      <h3>Le problème</h3>
+      <p>Beaucoup de patients, surtout âgés, oublient leurs médicaments ou leurs rendez-vous, comprennent mal leur diagnostic et ont du mal à joindre leur médecin. Les traitements sont mal suivis et les complications arrivent.</p>
+    </div>
+    <div class="box">
+      <h3>La cible</h3>
+      <p>Les personnes âgées et les patients atteints de maladies chroniques (diabète, hypertension…), ainsi que leurs médecins et leurs proches aidants.</p>
+    </div>
+    <div class="box">
+      <h3>La solution</h3>
+      <p>Des rappels de médicaments et de rendez-vous, une messagerie avec le médecin et un chatbot qui explique le diagnostic et conseille régimes et exercices, sous la supervision du médecin.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Ce que l'application fait pour vous</h2>
+  <p class="lead">Chaque fonctionnalité est un service concret. L'originalité n'est pas l'intelligence artificielle elle-même, mais ce qu'elle apporte au patient.</p>
+  <dl class="feat">
+    <div><dt>Rappel des médicaments</dt><dd>Une notification arrive à l'heure de chaque prise, avec le nom et la dose. Moins d'oublis, meilleur suivi du traitement.</dd></div>
+    <div><dt>Où trouver le médicament</dt><dd>L'application indique comment l'obtenir (pharmacie, renouvellement d'ordonnance) et évite les ruptures de traitement.</dd></div>
+    <div><dt>Rappel de rendez-vous</dt><dd>Le patient est prévenu deux jours avant sa consultation. Moins de rendez-vous manqués, du temps gagné pour le médecin.</dd></div>
+    <div><dt>Messagerie patient-médecin</dt><dd>On pose une question sans se déplacer ni appeler. La communication est plus simple et plus rapide.</dd></div>
+    <div><dt>Explication du diagnostic</dt><dd>Le chatbot reformule le diagnostic du médecin en mots simples pour mieux comprendre la maladie et le traitement.</dd></div>
+    <div><dt>Régimes et exercices adaptés</dt><dd>Des conseils selon la maladie et les médicaments, validés par le médecin, pour prendre soin de soi en sécurité.</dd></div>
+    <div><dt>Mode proche aidant</dt><dd>Un membre de la famille reçoit aussi les alertes, pour que les personnes âgées ne restent pas seules face à leur traitement.</dd></div>
+  </dl>
+</section>
+
+<section id="ia">
+  <h2>L'approche d'intelligence artificielle</h2>
+  <p class="lead">L'application combine trois approches : le RAG pour la fiabilité, un agent pour l'action et plusieurs agents spécialisés pour se partager les tâches.</p>
+  <div class="three">
+    <div class="box"><h3>RAG</h3><p>L'IA cherche d'abord dans des documents fiables (dossier du patient, ordonnance, conseils du médecin) avant de répondre. Elle n'invente pas.</p></div>
+    <div class="box"><h3>Agent IA</h3><p>Il agit : programmer un rappel, prévenir un proche, transmettre une question au médecin.</p></div>
+    <div class="box"><h3>Multi-agents</h3><p>Des agents spécialisés collaborent : explication, rappels, conseils et sécurité.</p></div>
+  </div>
+
+  <h3 style="font-family:var(--serif);margin:2.2rem 0 1rem">Schéma de fonctionnement</h3>
+  <ol class="flow">
+    <li><strong>Entrées :</strong> question du patient, ordonnance, rendez-vous, notes du médecin</li>
+    <li><strong>Agent coordinateur :</strong> comprend la demande, consulte le RAG (dossier validé, notices, guides de santé), puis décide de l'action : rappel, explication, conseil ou message au médecin</li>
+    <li><strong>Agent conseiller :</strong> transforme les informations en réponse simple (diagnostic, régime, exercices) ou en rappel</li>
+    <li><strong>Agent sécurité :</strong> compare la réponse aux sources et aux consignes du médecin, la renvoie à l'agent conseiller si nécessaire et alerte en cas de risque</li>
+    <li class="end"><strong>Validation du médecin</strong> (cas sensibles) → <strong>Résultat :</strong> réponse ou notification envoyée au patient, et au proche aidant si besoin</li>
+  </ol>
+</section>
+
+<section id="donnees">
+  <h2>Données, sources et outils</h2>
+  <div class="cols" style="margin-top:1.5rem">
+    <div>
+      <h3>Les données</h3>
+      <ul>
+        <li>Informations du patient : âge, maladies, allergies</li>
+        <li>Ordonnance : médicaments, doses, horaires</li>
+        <li>Rendez-vous et confirmations de prise</li>
+        <li>Messages avec le médecin</li>
+        <li>Diagnostic, notes, régime et exercices du médecin</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Les sources fiables</h3>
+      <ul>
+        <li>Dossier validé par le médecin (source principale)</li>
+        <li>Notices de médicaments officielles</li>
+        <li>Guides de santé reconnus (OMS, ministère de la Santé)</li>
+        <li>Guides de nutrition et d'exercices validés</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Les outils</h3>
+      <ul>
+        <li>Application : React, Flutter ou React Native</li>
+        <li>Serveur : Python (FastAPI) ou Node.js</li>
+        <li>Base de données : PostgreSQL ou Firebase</li>
+        <li>Notifications : Firebase Cloud Messaging, SMS</li>
+        <li>Chatbot et agents : un modèle de langage avec LangChain ou LlamaIndex</li>
+        <li>RAG : base vectorielle (Chroma, pgvector)</li>
+        <li>Ordonnances : OCR (option)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="utilites">
+  <h2>À quoi sert l'application</h2>
+  <p class="lead">Une même application qui apporte quelque chose à chaque niveau de la vie.</p>
+  <div class="scale">
+    <details open><summary>Pour la personne</summary><p>Plus d'autonomie, de sécurité et de confiance : moins d'oublis, une meilleure compréhension de sa maladie et des habitudes plus saines.</p></details>
+    <details><summary>Pour la famille</summary><p>Plus de tranquillité et de solidarité : les proches savent que le traitement est suivi, sans appeler sans cesse.</p></details>
+    <details><summary>Pour la relation médecin-patient</summary><p>Une communication plus simple, un médecin qui gagne du temps et des problèmes repérés plus tôt.</p></details>
+    <details><summary>Pour la société</summary><p>Moins de complications et d'hospitalisations évitables, un accès aux soins plus égal pour les personnes isolées et des coûts de santé réduits.</p></details>
+    <details><summary>Les valeurs défendues</summary><p>Prendre soin, solidarité entre générations, responsabilité envers sa santé et dignité : vieillir en restant autonome.</p></details>
+  </div>
+</section>
+
+<section id="scenario">
+  <h2>Un exemple : la journée de Fatma, 72 ans</h2>
+  <p class="lead">Fatma vit seule et a du diabète. Sa fille Sonia habite loin. Son médecin, le Dr Karim, a enregistré son ordonnance dans l'application.</p>
+  <ol class="story">
+    <li><strong>Le matin :</strong> Fatma reçoit un rappel pour son médicament et appuie sur « Pris ».</li>
+    <li><strong>À midi :</strong> elle demande au chatbot : « Je peux manger des dattes ? » Il répond simplement, selon son dossier : « Très peu, car elles sont sucrées. »</li>
+    <li><strong>L'après-midi :</strong> elle signale des vertiges. L'application prévient le Dr Karim, qui lui répond et lui propose un rendez-vous.</li>
+    <li><strong>Deux jours avant le rendez-vous :</strong> elle reçoit un rappel.</li>
+    <li><strong>Le soir :</strong> si elle oublie son médicament, l'application la relance, puis prévient Sonia en cas d'oublis répétés.</li>
+  </ol>
+  <div class="result">Résultat : Fatma reste autonome, Sonia est rassurée et le médecin suit sa patiente à distance.</div>
+</section>
+
+<section id="responsabilite">
+  <h2>Contraintes et responsabilité</h2>
+  <div class="three" style="margin-top:1.5rem">
+    <div class="box">
+      <h3>Contrainte technique ou économique</h3>
+      <p>Les appels répétés au chatbot et l'envoi de nombreux SMS peuvent augmenter les coûts.</p>
+      <p style="margin-top:.6rem"><strong>Mesure :</strong> envoyer les rappels directement à partir de l'ordonnance, sans passer par l'IA, et ne solliciter l'IA que pour les questions des patients.</p>
+    </div>
+    <div class="box">
+      <h3>Enjeu éthique</h3>
+      <p>Une explication inventée ou un conseil de régime inadapté peut mettre en danger la santé du patient et nuire à la confiance.</p>
+      <p style="margin-top:.6rem"><strong>Mesure :</strong> vérifier les réponses auprès du dossier validé par le médecin, signaler les informations manquantes, renvoyer vers le médecin en cas de doute et exiger une validation humaine pour les cas sensibles.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">Mamie Pilule : projet d'application de santé. L'application assiste le patient, elle ne remplace jamais le médecin.</div>
+</footer>
+
+</body>
+</html>
